@@ -1,0 +1,64 @@
+.terminal-component {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #1e1e1e;
+}
+
+.terminal-header {
+  height: 35px;
+  background-color: #2d2d30;
+  border-bottom: 1px solid #3e3e42;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 12px;
+}
+
+.terminal-header h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: #cccccc;
+  letter-spacing: 0.5px;
+}
+
+.terminal-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.terminal-actions button {
+  background: none;
+  border: 1px solid #555555;
+  color: #cccccc;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 3px;
+  font-size: 11px;
+  transition: all 0.2s;
+}
+
+.terminal-actions button:hover {
+  background-color: #3e3e42;
+  border-color: #666666;
+}
+
+.terminal-content {
+  flex: 1;
+  padding: 8px;
+  overflow: hidden;
+}
+
+/* Override xterm default styles */
+.terminal-content .xterm {
+  height: 100% !important;
+  padding: 0;
+}
+
+.terminal-content .xterm-viewport {
+  background-color: #1e1e1e !important;
+}
+
+.terminal-content .xterm-screen {
+  background-color: #1e1e1e !important;
+}
